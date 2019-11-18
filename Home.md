@@ -1,7 +1,7 @@
 Welcome to the kernelmodule wiki!
 
-== Kernel Module Build for MSM-3.18 ==
-=== Prepare MSM-3.18 kernel objects ===
+# Kernel Module Build for MSM-3.18
+## Prepare MSM-3.18 kernel objects
 <pre>
  make O=out ARCH=arm64 CROSS_COMPILE=~/Work/a1_mcs_release0120/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9/bin/aarch64-linux-android- msmcortex_defconfig
  make O=out ARCH=arm64 CROSS_COMPILE=~/Work/a1_mcs_release0120/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9/bin/aarch64-linux-android- -j4
@@ -11,7 +11,7 @@ Welcome to the kernelmodule wiki!
  Then the kernel objects are available at out folder;
 </pre>
 
-=== Prepare files for kernel modules build ===
+## Prepare files for kernel modules build
 <pre>
 benjaminli@benjaminli-OptiPlex-9020:~/Work/opensrc/kernelmodule$ ls -al pepper_rcu
 总用量 80
@@ -44,7 +44,7 @@ The contents in the out folders are copied from MSM-3.18 out folder;
 pepper_rcu folder is the smallest build environment for MSM-3.18 kernel modules;
 </pre>
 
-=== Prepare Makefile ===
+## Prepare Makefile
 <pre>
 obj-m += hello.o
 
